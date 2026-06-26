@@ -1,7 +1,11 @@
 hello 
 print("This is my first line")
 
+<<<<<<< HEAD
 print : fro first commit 
 print : for second commit
 print : for third commit
 print : for fourth commit 
+=======
+
+>>>>>>> parent of 05903d7 (First commit)
