@@ -1,4 +1,4 @@
 import  mymodule
 print("my first line")
-print("my second line")s
+print("my latest second line")
 hi
